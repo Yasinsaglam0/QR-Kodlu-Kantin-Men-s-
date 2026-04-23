@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijital Menü - Modern & Şık</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0c0c0c;
+            --accent: #d4af37; /* Altın Sarısı */
+            --text-light: #ffffff;
+            --text-dim: #b5b5b5;
+            --card-bg: #161616;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-light);
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .menu-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .menu-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: var(--accent);
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+
+        .menu-header p {
+            color: var(--text-dim);
+            letter-spacing: 2px;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+
+        .category {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            border-top: 3px solid var(--accent);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .category-title {
+            color: var(--accent);
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+
+        .category-subtitle {
+            color: var(--text-dim);
+            font-size: 0.85rem;
+            margin-bottom: 25px;
+            font-style: italic;
+            display: block;
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #2a2a2a;
+            padding-bottom: 5px;
+        }
+
+        .item-name {
+            font-size: 0.95rem;
+            font-weight: 400;
+            padding-right: 10px;
+        }
+
+        .item-price {
+            color: var(--accent);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 768px) {
+            .menu-header h1 { font-size: 2.5rem; }
+            .container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-header">
+        <h1>KANTİN MENÜ</h1>
+        <p>Taze • Lezzetli • Pratik</p>
+    </div>
+
+    <div class="container">
+
+        <div class="category">
+            <h2 class="category-title">Çıtır Lezzetler</h2>
+            <span class="category-subtitle">Mola saatlerinin en kıtır eşlikçileri.</span>
+            
+            <div class="item"><span class="item-name">Ülker Susamlı Çubuk Kraker</span><span class="item-price">20 TL</span></div>
+            <div class="item"><span class="item-name">Ülker Çubuk Kraker</span><span class="item-price">10 TL</span></div>
+            <div class="item"><span class="item-name">Eti Crax Patlayan Lezzet</span><span class="item-price">20 TL</span></div>
+            <div class="item"><span class="item-name">Eti Crax (Peynirli-Baharatlı)</span><span class="item-price">25 TL</span></div>
+            <div class="item"><span class="item-name">Ülker Çizi Çıtır Atıştırmalık</span><span class="item-price">35 TL</span></div>
+            <div class="item"><span class="item-name">ETİ Gong Çeşitleri</span><span class="item-price">17 TL</span></div>
+            <div class="item"><span class="item-name">Eti Gong Pops Çeşitleri</span><span class="item-price">45 TL</span></div>
+            <div class="item"><span class="item-name">Master Puff Cips Çeşitleri</span><span class="item-price">50 TL</span></div>
+            <div class="item"><span class="item-name">Patos Cips Çeşitleri</span><span class="item-price">60 TL</span></div>
+            <div class="item"><span class="item-name">Cipso Cips Çeşitleri</span><span class="item-price">60 TL</span></div>
+            <div class="item"><span class="item-name">Cipso Tube</span><span class="item-price">75 TL</span></div>
+        </div>
+
+        <div class="category">
+            <h2 class="category-title">Doyurucu Tatlar</h2>
+            <span class="category-subtitle">Sıcak sıcak, tam kıvamında hazırlananlar.</span>
+            
+            <div class="item"><span class="item-name">Kaşarlı Tost</span><span class="item-price">70 TL</span></div>
+            <div class="item"><span class="item-name">Kaşarlı Domatesli Tost</span><span class="item-price">75 TL</span></div>
+            <div class="item"><span class="item-name">Sucuklu Tost</span><span class="item-price">80 TL</span></div>
+            <div class="item"><span class="item-name">Karışık Tost</span><span class="item-price">100 TL</span></div>
+            <div class="item"><span class="item-name">Atom Karışık</span><span class="item-price">120 TL</span></div>
+            <div class="item"><span class="item-name">Kasap Köfte</span><span class="item-price">150 TL</span></div>
+            <div class="item"><span class="item-name">Şinitzel</span><span class="item-price">130 TL</span></div>
+            <div class="item"><span class="item-name">Çiğköfte</span><span class="item-price">85 TL</span></div>
+        </div>
+
+        <div class="category">
+            <h2 class="category-title">Bisküvi Dünyası</h2>
+            <span class="category-subtitle">Çay ve kahvenin en yakın dostları.</span>
+            
+            <div class="item"><span class="item-name">Benimo / Nero</span><span class="item-price">35 TL</span></div>
+            <div class="item"><span class="item-name">Albeni Atıştırmalık</span><span class="item-price">35 TL</span></div>
+            <div class="item"><span class="item-name">Tutku / Saklıköy / Biskrem</span><span class="item-price">28 TL</span></div>
+            <div class="item"><span class="item-name">Çiziviç / Hanımeller / İkram</span><span class="item-price">28 TL</span></div>
+            <div class="item"><span class="item-name">Eti Cin / Kremalı</span><span class="item-price">28 TL</span></div>
+            <div class="item"><span class="item-name">Eti Burçak (Normal/Sultani)</span><span class="item-price">25 TL</span></div>
+            <div class="item"><span class="item-name">Rulokat Rulo Gofret</span><span class="item-price">25 TL</span></div>
+        </div>
+
+        <div class="category">
+            <h2 class="category-title">Tatlı Kaçamaklar</h2>
+            <span class="category-subtitle">Enerjiye ihtiyaç duyduğunuz o anlar için.</span>
+            
+            <div class="item"><span class="item-name">Eti Hoşbeş / Katkatkat</span><span class="item-price">18 TL</span></div>
+            <div class="item"><span class="item-name">Eti Puf / Dev Çokomel</span><span class="item-price">10 TL</span></div>
+            <div class="item"><span class="item-name">Piko / Cocostar / Wanted / Hobby</span><span class="item-price">15 TL</span></div>
+            <div class="item"><span class="item-name">Canga / Tutku Tart / Browni</span><span class="item-price">25 TL</span></div>
+            <div class="item"><span class="item-name">Eti Karam Gurme</span><span class="item-price">35 TL</span></div>
+            <div class="item"><span class="item-name">Ülker Fındık Rüyası</span><span class="item-price">40 TL</span></div>
+            <div class="item"><span class="item-name">Eti Bütün Antep Fıstıklı Kare</span><span class="item-price">100 TL</span></div>
+            <div class="item"><span class="item-name">Dankek / Popkek Çeşitleri</span><span class="item-price">15 TL</span></div>
+        </div>
+
+        <div class="category">
+            <h2 class="category-title">Ferahlatıcılar</h2>
+            <span class="category-subtitle">Susuzluğunuzu en taze şekilde giderin.</span>
+            
+            <div class="item"><span class="item-name">Black Brun Büyük</span><span class="item-price">60 TL</span></div>
+            <div class="item"><span class="item-name">Cola Turka / Didi / Sarıyer</span><span class="item-price">40 TL</span></div>
+            <div class="item"><span class="item-name">Juss Tea / Citrus</span><span class="item-price">35 TL</span></div>
+            <div class="item"><span class="item-name">Dost Süt / Halk Meyve Suyu</span><span class="item-price">25 TL</span></div>
+            <div class="item"><span class="item-name">Avşar / Freşa Maden Suyu</span><span class="item-price">25 TL</span></div>
+            <div class="item"><span class="item-name">Beypazarı</span><span class="item-price">15 TL</span></div>
+        </div>
+
+        <div class="category">
+            <h2 class="category-title">Barista Köşesi</h2>
+            <span class="category-subtitle">Gerçek kahve çekirdeklerinden gelen huzur.</span>
+            
+            <div class="item"><span class="item-name">Türk Kahvesi / Espresso</span><span class="item-price">40 TL</span></div>
+            <div class="item"><span class="item-name">Americano</span><span class="item-price">50 TL</span></div>
+            <div class="item"><span class="item-name">Latte / Cappucinno</span><span class="item-price">75 TL</span></div>
+            <div class="item"><span class="item-name">Bizz Cafe Çeşitleri / Salep</span><span class="item-price">20 TL</span></div>
+            <div class="item"><span class="item-name">Deren Form Bitki Çayları</span><span class="item-price">10 TL</span></div>
+        </div>
+
+    </div>
+
+</body>
+</html>
